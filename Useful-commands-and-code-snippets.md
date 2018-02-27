@@ -1,0 +1,1 @@
+- Copy files from CF 2016 containers to local machine through ssh: ` cf ssh MY-APP -c 'tar -cf - *.log' | tar -x `
